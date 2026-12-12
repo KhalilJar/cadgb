@@ -17,7 +17,7 @@ lint pass that catches the mistakes a preview cannot show.
 
 | 总平面布置图　1:100 | 工艺高程图　横 1:100 / 竖 1:50 | 主体设备结构图　1:50 |
 |:---:|:---:|:---:|
-| ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/plan.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/elevation.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/structure.png) |
+| ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/plan.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/elevation.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/structure_ao.png) |
 
 三层图分别演示了三件最难自动化的东西：**构筑物编号与图例**、**竖向放大后的双比例标注**、**剖面线与真尺寸链**。
 
