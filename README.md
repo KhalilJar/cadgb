@@ -13,7 +13,13 @@ lint pass that catches the mistakes a preview cannot show.
 [![Python](https://img.shields.io/pypi/pyversions/cadgb.svg)](https://pypi.org/project/cadgb/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-![示例图纸](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/sample.png)
+下面三张是用**同一套代码**生成的真实工程图纸（`cadgb` 就是从这份绘图脚本里提炼出来的）：
+
+| 总平面布置图　1:100 | 工艺高程图　横 1:100 / 竖 1:50 | 主体设备结构图　1:50 |
+|:---:|:---:|:---:|
+| ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/plan.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/elevation.png) | ![](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/structure.png) |
+
+三层图分别演示了三件最难自动化的东西：**构筑物编号与图例**、**竖向放大后的双比例标注**、**剖面线与真尺寸链**。
 
 ---
 
@@ -81,6 +87,10 @@ for warning in cadgb.lint(dwg.doc):     # 交图前自检
 ```python
 cadgb.render_png("plan.dxf", "plan.png", paper="A2", scale=100, monochrome=True)
 ```
+
+上面这段代码的完整产出（`cadgb sample` 命令生成的就是它）：
+
+![cadgb 最小示例](https://raw.githubusercontent.com/KhalilJar/cadgb/main/docs/images/sample.png)
 
 ## 核心对象
 
