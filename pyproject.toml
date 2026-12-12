@@ -9,9 +9,9 @@ description = "Chinese GB-style engineering drawing templates for ezdxf: layers,
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "cadgb contributors" }]
+authors = [{ name = "Jay Jar" }]
 keywords = [
-  "dxf", "dwg", "cad", "ezdxf", "drawing", "engineering",
+  "dxf", "cad", "ezdxf", "drawing", "engineering",
   "title-block", "elevation", "dimension", "gb", "china",
 ]
 classifiers = [
