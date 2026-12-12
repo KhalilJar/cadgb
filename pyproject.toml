@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cadgb"
+version = "0.1.0"
+description = "Chinese GB-style engineering drawing templates for ezdxf: layers, title block, real dimensions, elevation marks, legend."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "cadgb contributors" }]
+keywords = [
+  "dxf", "dwg", "cad", "ezdxf", "drawing", "engineering",
+  "title-block", "elevation", "dimension", "gb", "china",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Manufacturing",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Multimedia :: Graphics :: Editors :: Vector-Based",
+]
+dependencies = ["ezdxf>=1.1"]
+
+[project.optional-dependencies]
+render = ["matplotlib>=3.5"]
+dev = ["pytest>=7.0", "build>=1.0", "twine>=4.0"]
+
+[project.scripts]
+cadgb = "cadgb.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/KhalilJar/cadgb"
+Repository = "https://github.com/KhalilJar/cadgb"
+Issues = "https://github.com/KhalilJar/cadgb/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cadgb"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/examples", "/tests", "/README.md", "/LICENSE", "/CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
